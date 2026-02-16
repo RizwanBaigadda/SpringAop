@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:aop="http://www.springframework.org/schema/aop"
+    xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd
+        http://www.springframework.org/schema/aop http://www.springframework.org/schema/aop/spring-aop.xsd">
+
+    <!-- Bean definitions here -->
+
+    <aop:aspectj-autoproxy />
+
+    <!-- Define the payment bean without the annotation -->
+    <bean class="com.springjdbc.SpringAop.aop.Myinterfaceimple" name="payment" />
+
+    <!-- Define the MyAspect aspect with annotation  -->
+    <bean class="com.springaop.aspect.MyAspect" name="myaspect" />
+
+</beans>
